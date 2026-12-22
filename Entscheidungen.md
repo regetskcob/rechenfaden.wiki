@@ -1,0 +1,40 @@
+Alle vom Dezember 2026, soweit nichts anderes dabeisteht.
+
+## Name
+
+- **Rechenfaden.** Der Name sagt, was die App besonders macht: Fäden zwischen Zahlen ziehen. Bis zum 22. Dezember 2026 hieß sie Zahlenfeld.
+- **Nicht Rechenkette.** So heißen in der Grundschule eine Perlenkette zum Zählen und eine Übungsform. Die App würde für Lernmaterial gehalten.
+
+## Gestaltung
+
+- **Native iOS-Optik.** Kein eigenes Designsystem. Die App soll sich anfühlen wie ein Teil des Systems, mit Glas, wo Bedienelemente schweben.
+- **Catalyst statt eigener Mac-App.** Eine Codebasis für alle drei Geräte.
+- **Keine Titelleiste auf breiten Bildschirmen.** Der Zettel schwebt über der Fläche, darüber steht der Name der Rechnung. Ohne ihn wusste man nicht, welches Blatt offen ist.
+- **Zettel am Mac feiner, Ziffernblock unverändert.** Die Wertespalte wirkte zu wuchtig, der Ziffernblock nicht.
+- **Feste Werte stehen nur einmal da.** Bei „Länge 5 m“ wäre das Ergebnis daneben doppelt.
+- **Farbige Kapseln wie in Numbers, je Variable eine feste Farbe.** So ist in jeder Formel zu sehen, woher ein Wert kommt.
+- **Formeln werden nie abgeschnitten.** Karten wachsen mit, lange Formeln brechen um.
+- **Zwei Ansichten für Formeln.** „Einfach“ liest sich wie der Zettel, „Mathematisch“ wie im Schulbuch.
+
+## Rechnen und Bedienen
+
+- **Gruppen heißen, wie man will.** „Einkaufszettel“ passt nicht zu jeder Rechnung.
+- **Sichtbarer Knopf „Neue Gruppe“.** Vorher ging es nur über ein Zeilenmenü, das niemand fand.
+- **Hilfsrechnungen lassen sich abtrennen.** Zwischenschritte stehen dann in einer eigenen Gruppe, die Ergebnisse bleiben übersichtlich.
+- **Gruppen nebeneinander.** Alles untereinander ergab bei langen Rechnungen einen schmalen Streifen, in dem nichts lesbar war.
+- **Rückfrage bei gleich großen Werten.** Ein Faden von 4 m auf 4 m kann koppeln, addieren oder malnehmen heißen. Das kann die App nicht wissen.
+- **Nach jedem Maß zum nächsten Feld.** Beim Aufmaß hat man keine Hand frei.
+- **Deutsch.** Oberfläche, Zahlenschreibweise und Textleser sind deutsch.
+
+## Technik
+
+- **Rechenkern als eigenes Paket.** Alles, was falsch rechnen oder Daten verlieren kann, ist ohne Oberfläche testbar.
+- **Xcode-Projekt wird erzeugt.** `project.yml` lässt sich lesen und vergleichen, eine Projektdatei kaum.
+- **Sprachmodell nur auf dem Gerät und nur als Vorschlag.** In einem Versuch mit sechs Aufgaben lagen zwei richtig. Deshalb rechnet die App selbst, prüft den Vorschlag und übernimmt nichts ungefragt. An einer großen Aufgabe scheiterte es ganz, die großen Beispiele sind von Hand gebaut.
+- **Messgeräte über offene Projekte.** Die Hersteller veröffentlichen ihre Protokolle nicht.
+- **iCloud über `CKSyncEngine`, ein Datensatz je Blatt.** Kein eigener Server und kein Konto. Zwei Geräte stören sich nur, wenn sie dasselbe Blatt ändern.
+- **Lieber eine Kopie zu viel.** Siehe [[iCloud-Abgleich]].
+
+## Lizenz
+
+**MIT.** Die App soll kostenlos im App Store erscheinen, der Code allen offenstehen. Überlegt wurde auch, kommerzielle Nutzung zu verbieten. Damit wäre es kein Open Source im üblichen Sinn mehr, deshalb fiel die Wahl auf MIT.
