@@ -8,6 +8,10 @@ Früh in der Entwicklung ließen sich ältere Blätter nach einer Änderung nich
 - Fälle von `Atom` und `Operation` werden nie umbenannt oder entfernt, ihr Name steht in den Dateien.
 - Zu jeder Änderung am Format kommt eine Datei der bisherigen Fassung nach `Tests/RechenfadenKitTests/Fixtures`. Vorhandene Dateien dort bleiben, wie sie sind.
 
+## Fixierte Zeile
+
+`Sheet.pinned` nennt die Zeile, die unten stehen bleibt. Fehlt das Feld, ist nichts fixiert.
+
 ## Wenn etwas schiefgeht
 
 - **Datei lässt sich nicht öffnen:** Sie bleibt unberührt. Die App zeigt Beispiele und speichert nichts, bis sie neu gestartet wird.

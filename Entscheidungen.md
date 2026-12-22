@@ -11,6 +11,7 @@ Alle vom Dezember 2026, soweit nichts anderes dabeisteht.
 - **Catalyst statt eigener Mac-App.** Eine Codebasis für alle drei Geräte.
 - **Keine Titelleiste auf breiten Bildschirmen.** Der Zettel schwebt über der Fläche, darüber steht der Name der Rechnung. Ohne ihn wusste man nicht, welches Blatt offen ist.
 - **Zettel am Mac feiner, Ziffernblock unverändert.** Die Wertespalte wirkte zu wuchtig, der Ziffernblock nicht.
+- **Knöpfe unter der Fläche in einer leicht deckenden Leiste.** Durch klares Glas schienen Karten und Fäden, die Beschriftung war schlecht zu lesen. Alle Knöpfe sind gleich hoch.
 - **Feste Werte stehen nur einmal da.** Bei „Länge 5 m“ wäre das Ergebnis daneben doppelt.
 - **Farbige Kapseln wie in Numbers, je Variable eine feste Farbe.** So ist in jeder Formel zu sehen, woher ein Wert kommt.
 - **Formeln werden nie abgeschnitten.** Karten wachsen mit, lange Formeln brechen um.
@@ -23,6 +24,8 @@ Alle vom Dezember 2026, soweit nichts anderes dabeisteht.
 - **Hilfsrechnungen lassen sich abtrennen.** Zwischenschritte stehen dann in einer eigenen Gruppe, die Ergebnisse bleiben übersichtlich.
 - **Gruppen nebeneinander.** Alles untereinander ergab bei langen Rechnungen einen schmalen Streifen, in dem nichts lesbar war.
 - **Rückfrage bei gleich großen Werten.** Ein Faden von 4 m auf 4 m kann koppeln, addieren oder malnehmen heißen. Das kann die App nicht wissen.
+- **Die letzte Zeile lässt sich fixieren.** Bei langen Rechnungen bleibt die Endsumme unten stehen, während der Rest scrollt.
+- **Mac und iPad mit Tastatur wie ein Textfeld.** Ein Klick in eine Zahl setzt den Cursor zwischen die Ziffern, danach lässt sich sofort tippen. Ohne Tastatur landet der Cursor am Ende der Zahl, weil ein Finger zu ungenau trifft.
 - **Nach jedem Maß zum nächsten Feld.** Beim Aufmaß hat man keine Hand frei.
 - **Deutsch.** Oberfläche, Zahlenschreibweise und Textleser sind deutsch.
 
