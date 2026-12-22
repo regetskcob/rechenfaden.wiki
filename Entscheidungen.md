@@ -27,6 +27,10 @@ Alle vom Dezember 2026, soweit nichts anderes dabeisteht.
 - **Die letzte Zeile lässt sich fixieren.** Bei langen Rechnungen bleibt die Endsumme unten stehen, während der Rest scrollt.
 - **Mac und iPad mit Tastatur wie ein Textfeld.** Ein Klick in eine Zahl setzt den Cursor zwischen die Ziffern, danach lässt sich sofort tippen. Ohne Tastatur landet der Cursor am Ende der Zahl, weil ein Finger zu ungenau trifft.
 - **Nach jedem Maß zum nächsten Feld.** Beim Aufmaß hat man keine Hand frei.
+- **Summen anderer Blätter behalten ihren letzten Wert.** Wird die Quelle gelöscht, soll keine Rechnung zusammenbrechen.
+- **Runden in der sichtbaren Einheit.** Wer 14,6 cm rundet, erwartet 15 cm und nicht 0 m.
+- **Beträge im PDF immer mit Cent und in Spalten.** Nur so stehen Tausenderpunkte und Kommas untereinander. Die Endsumme ist deshalb nicht größer gesetzt, sie hat eine Linie und einen Doppelstrich.
+- **Die Übersicht im PDF listet Ergebnisse und zählt nichts zusammen.** Eine Gruppe kann Netto und Brutto enthalten, eine automatische Summe wäre dann falsch.
 - **Deutsch.** Oberfläche, Zahlenschreibweise und Textleser sind deutsch.
 
 ## Technik

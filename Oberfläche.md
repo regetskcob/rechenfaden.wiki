@@ -27,6 +27,10 @@ Die Gesten sind UIKit-Erkenner, weil sie dem Scrollen den Vortritt lassen könne
 
 Die Zurück-Geste von iOS funktioniert in der App nur vom Bildschirmrand. Sonst finge sie das Ziehen nach rechts ab.
 
+## Teilen
+
+`SharedPaper` zeichnet Blätter für PDF und Bild, schwarz auf weiß. Das PDF hat A4-Seiten. Passt eine Rechnung nicht auf eine Seite, beginnt sie mit einer Übersicht der Gruppen und der fixierten Endsumme. Gruppen bleiben zusammen, wenn sie auf eine Seite passen, sonst steht auf der nächsten „(Fortsetzung)“. Ein Bild ist mindestens eine A4-Seite hoch und wächst bei langen Rechnungen.
+
 ## Formeln
 
 - **Einfach:** Verweise sind farbige Kapseln, Klammern und Funktionen graue Blöcke. Lange Formeln brechen um und rücken ein.

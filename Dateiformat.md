@@ -12,6 +12,16 @@ Früh in der Entwicklung ließen sich ältere Blätter nach einer Änderung nich
 
 `Sheet.pinned` nennt die Zeile, die unten stehen bleibt. Fehlt das Feld, ist nichts fixiert.
 
+## Einheit, Vorlage, Werte aus anderen Blättern
+
+Seit 0.2.0:
+
+- `Line.unit` ist die gewählte Einheit des Ergebnisses. Fehlt sie, entscheidet die App.
+- `Sheet.isTemplate` kennzeichnet eine Vorlage.
+- `Sheet.imports` nennt Werte aus anderen Blättern: Blatt, Zeile (ohne Zeile gilt die Summe) und den letzten bekannten Wert. In der Rechnung steht `Atom.external` mit der Kennung des Eintrags.
+
+Version 0.1.0 kann Blätter mit den neuen Rechenzeichen nicht lesen.
+
 ## Wenn etwas schiefgeht
 
 - **Datei lässt sich nicht öffnen:** Sie bleibt unberührt. Die App zeigt Beispiele und speichert nichts, bis sie neu gestartet wird.

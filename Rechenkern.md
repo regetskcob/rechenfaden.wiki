@@ -1,6 +1,6 @@
 ## Blatt, Zeile, Atom
 
-Ein `Sheet` ist eine Liste von `Line`. Eine Zeile hat einen Namen und eine Rechnung aus `Atom`: Ziffer, Rechenzeichen, Verweis, Einheit, Prozent, Quadrat, Wurzel, „aufrunden“ und Klammern. Ziffern bleiben einzeln, damit der Cursor zwischen ihnen stehen kann.
+Ein `Sheet` ist eine Liste von `Line`. Eine Zeile hat einen Namen und eine Rechnung aus `Atom`: Ziffer, Rechenzeichen, Verweis, Einheit, Prozent, Quadrat, Wurzel, Klammern, ein Wert aus einem anderen Blatt und die Funktionen `aufrunden`, `abrunden`, `runden`, `min` und `max`. Ziffern bleiben einzeln, damit der Cursor zwischen ihnen stehen kann.
 
 Ein Verweis nennt die Kennung der anderen Zeile, nicht ihren Namen. Umbenennen bricht deshalb nichts.
 
@@ -12,11 +12,22 @@ Eine Zeile mit Namen und ohne Rechnung ist eine **Überschrift** und beginnt ein
 
 - `Betrag + 10 %` schlägt zehn Prozent auf. Sonst zählen 10 % als 0,1.
 - `aufrunden` rundet erst auf neun Nachkommastellen. Sonst würde aus 12,000000000001 eine 13.
+- Ein zweiter Wert nennt die Nachkommastellen: `runden(10 € ÷ 3; 2)`. Gerundet wird in der Einheit, die man sieht: `runden(14,6 cm)` ergibt 15 cm.
+- Ein Quadrat hinter einer Funktion gilt für ihr Ergebnis: `aufrunden(2,5)²` ist 9.
 - Wird eine Zeile gelöscht, behalten die Zeilen, die sie benutzt haben, ihren letzten Wert. Die App sagt das dazu.
 
 ## Einheiten
 
 `Quantity` ist eine Zahl mit Dimensionen, `52 €/m²` also 52 mit `€: 1, m: −2`. Malnehmen und Teilen verrechnen die Dimensionen, Addieren verlangt gleiche. Zentimeter und Kilometer werden zu Metern, Minuten zu Stunden. Ein getipptes Maß behält seine Schreibweise: 14,5 cm bleibt 14,5 cm.
+
+Das Ergebnis lässt sich in einer anderen Einheit zeigen. Weitergerechnet wird mit dem unveränderten Wert.
+
+## Werte aus anderen Blättern
+
+Ein `Import` verweist auf die Summe oder eine einzelne Zeile eines anderen Blattes. Die Summe ist die fixierte Zeile, sonst der letzte Betrag, sonst das letzte Ergebnis. Nach jeder Änderung bringt `Workbook.refreshed` alle Blätter auf den Stand, Quellen zuerst.
+
+- **Quelle gelöscht:** Der letzte Wert bleibt und trägt ein Warnzeichen. Vor dem Löschen sagt die App, welche Blätter betroffen sind.
+- **Kreis:** Die Auswahl bietet Blätter nicht an, die selbst vom offenen abhängen. Entsteht trotzdem ein Kreis, etwa über iCloud, zeigt die Zeile einen Fehler statt einer falschen Zahl.
 
 ## Text lesen
 
