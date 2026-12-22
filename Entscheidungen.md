@@ -23,6 +23,9 @@ Alle vom Dezember 2026, soweit nichts anderes dabeisteht.
 - **Sichtbarer Knopf „Neue Gruppe“.** Vorher ging es nur über ein Zeilenmenü, das niemand fand.
 - **Hilfsrechnungen lassen sich abtrennen.** Zwischenschritte stehen dann in einer eigenen Gruppe, die Ergebnisse bleiben übersichtlich.
 - **Gruppen nebeneinander.** Alles untereinander ergab bei langen Rechnungen einen schmalen Streifen, in dem nichts lesbar war.
+- **Verknüpfen auch im Zettel.** Bis Version 0.2.0 ging das nur auf der Fläche mit Fäden. Aus TestFlight kam, dass sich „Zubehör“ in der Liste nicht in die Summe aufnehmen ließ. Jetzt geht es durch Ziehen, über das Zeilenmenü und durch Tippen des Namens.
+- **Zeilenmenü auf iPhone und iPad hinter „•••“ statt auf Halten.** Halten und Ziehen gehört dem Verschieben. Das Menü öffnete sich genau dort, wohin man zog, und Loslassen wählte einen Punkt daraus. Am Mac bleibt der Rechtsklick.
+- **Beispiele in der Übersicht.** Im Menü des Blatts waren sie schlecht zu erreichen.
 - **Rückfrage bei gleich großen Werten.** Ein Faden von 4 m auf 4 m kann koppeln, addieren oder malnehmen heißen. Das kann die App nicht wissen.
 - **Die letzte Zeile lässt sich fixieren.** Bei langen Rechnungen bleibt die Endsumme unten stehen, während der Rest scrollt.
 - **Mac und iPad mit Tastatur wie ein Textfeld.** Ein Klick in eine Zahl setzt den Cursor zwischen die Ziffern, danach lässt sich sofort tippen. Ohne Tastatur landet der Cursor am Ende der Zahl, weil ein Finger zu ungenau trifft.

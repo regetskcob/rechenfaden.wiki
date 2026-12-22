@@ -20,12 +20,19 @@ SwiftUIs `ScrollView` kann nicht zoomen, deshalb liegt die Fläche in einer `UIS
 
 - **An einer Zahl ziehen** ändert sie, dazu erscheint eine Kurve des Endergebnisses.
 - **Am Kreis einer Karte ziehen** spannt einen Faden zu einer anderen Karte. Gleiche Einheiten werden addiert, alles andere malgenommen. Sind beide Werte gleich, fragt die App, was gemeint ist.
+- **Eine Zeile im Zettel halten und ziehen:** zwischen zwei Zeilen sortiert, auf einer Zeile verknüpft, mit denselben Regeln wie ein Faden. Die gezogene Zeile wird zur Karte, ein Rahmen mit „Verknüpfen“ oder eine Linie zeigt, was beim Loslassen passiert. Am Rand scrollt der Zettel mit.
 - **Mit dem Apple Pencil** beginnt ein Faden überall auf der Karte. Am echten Gerät ist das noch nicht geprüft.
 - **Eine Karte bewegen:** am Mac sofort, auf iPhone und iPad nach kurzem Halten, damit Scrollen möglich bleibt.
 
 Die Gesten sind UIKit-Erkenner, weil sie dem Scrollen den Vortritt lassen können. `DragGesture` kann das nicht. Oft bekommt die Karte die Berührung und nicht der Kreis. Deshalb erkennt die Karte selbst, ob ein Zug auf dem Kreis beginnt.
 
+Eine `List` meldet das Ablegen auf einzelnen Zeilen nicht. Deshalb liegt eine unsichtbare Fläche darüber (`RowLanding`), die Berührungen durchlässt, nur auf Ziehvorgänge hört und die Zeile selbst bestimmt.
+
 Die Zurück-Geste von iOS funktioniert in der App nur vom Bildschirmrand. Sonst finge sie das Ziehen nach rechts ab.
+
+## Text eingeben
+
+„Abc“ öffnet ein Textfeld für Namen und Rechnungen. Ein Name oder etwas wie „+ Zubehör“ landet am Cursor der gewählten Formel, eine ganze Rechnung wird eine neue Zeile. Beim Tippen erscheinen passende Namen. Die Eingabetaste ergänzt den ersten, wo die Rechnung auf einen Wert wartet („+ Zub“), sonst gilt das Wort als Erläuterung („200 € für die Wand“). Die Vorschau zeigt immer, was übernommen wird.
 
 ## Teilen
 
