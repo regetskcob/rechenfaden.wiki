@@ -24,7 +24,7 @@ Das Ergebnis lässt sich in einer anderen Einheit zeigen. Weitergerechnet wird m
 
 ## Werte aus anderen Blättern
 
-Ein `Import` verweist auf die Summe oder eine einzelne Zeile eines anderen Blattes. Die Summe ist die fixierte Zeile, sonst der letzte Betrag, sonst das letzte Ergebnis. Nach jeder Änderung bringt `Workbook.refreshed` alle Blätter auf den Stand, Quellen zuerst.
+Ein `Import` verweist auf die Summe oder eine einzelne Zeile eines anderen Blattes. Die Summe ist die fixierte Zeile, sonst der letzte Betrag, sonst das letzte Ergebnis. Steht darunter eine Zeile mit Fehler, die selbst mit Beträgen rechnet, gilt diese: Das andere Blatt meldet dann „prüfen“, statt still einen früheren Betrag zu nehmen. Eine unfertige Notiz ohne Beträge ändert die Summe nicht. Nach jeder Änderung bringt `Workbook.refreshed` alle Blätter auf den Stand, Quellen zuerst.
 
 - **Quelle gelöscht:** Der letzte Wert bleibt und trägt ein Warnzeichen. Vor dem Löschen sagt die App, welche Blätter betroffen sind.
 - **Kreis:** Die Auswahl bietet Blätter nicht an, die selbst vom offenen abhängen. Entsteht trotzdem ein Kreis, etwa über iCloud, zeigt die Zeile einen Fehler statt einer falschen Zahl.
