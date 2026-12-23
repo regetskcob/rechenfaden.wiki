@@ -45,6 +45,10 @@ Alle vom Dezember 2026, soweit nichts anderes dabeisteht.
 - **iCloud über `CKSyncEngine`, ein Datensatz je Blatt.** Kein eigener Server und kein Konto. Zwei Geräte stören sich nur, wenn sie dasselbe Blatt ändern.
 - **Lieber eine Kopie zu viel.** Siehe [[iCloud-Abgleich]].
 
+## Trinkgeld
+
+Alle Funktionen bleiben kostenlos. In der App-Store-Version kann man freiwillig ein Trinkgeld geben (drei Verbrauchskäufe, gleicher Dialog wie in Blende). Es schaltet nichts frei, und die App fragt nie von selbst. Der Link zu Buy Me a Coffee steht nur im README, weil Apple für Trinkgelder in der App den In-App-Kauf verlangt.
+
 ## Lizenz
 
 **MIT.** Die App soll kostenlos im App Store erscheinen, der Code allen offenstehen. Überlegt wurde auch, kommerzielle Nutzung zu verbieten. Damit wäre es kein Open Source im üblichen Sinn mehr, deshalb fiel die Wahl auf MIT.
